@@ -63,7 +63,7 @@ Admin > Questions has three tabs. **New joiner** and **Relieving** let HR edit e
 
 ## Open content items
 
-- Starter departments and services in `backend/src/hospital.js` are generic; edit on the admin screens.
+- Departments in `backend/src/hospital.js` come from the active-employee list (variants merged). `npm run sync-departments -- --apply` brings a database in line.
 - The Tamil wording of the interface and the generated Tamil intro text should be reviewed by a Tamil speaker.
 - The general-feedback Voice Guide has no recorded audio yet; upload per question on the Bot Conversation admin screen.
 - `SARVAM_TTS_MODEL` (default `bulbul:v3`) and `SARVAM_TTS_SPEAKER` can be set in `backend/.env`.

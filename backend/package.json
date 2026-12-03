@@ -9,6 +9,7 @@
     "start": "node src/index.js",
     "seed": "node scripts/seedUsers.js",
     "seed-mock": "node scripts/seedMockData.js",
+    "sync-departments": "node scripts/syncDepartments.js",
     "seed-demo": "node scripts/seedDemoFeedback.js",
     "remove-demo": "node scripts/seedDemoFeedback.js --remove",
     "clean-mock": "node scripts/removeMockFeedback.js",

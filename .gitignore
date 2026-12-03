@@ -43,3 +43,7 @@ backend/uploads/*
 !backend/uploads/feedback-voice/
 backend/uploads/feedback-voice/*
 !backend/uploads/feedback-voice/ai_voice/
+
+# Employee master data (personal details) - never commit
+*.csv
+*.xlsx
